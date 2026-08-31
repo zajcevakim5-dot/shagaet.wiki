@@ -1,1 +1,1 @@
-Welcome to the shagaet wiki!
+ShagoWiki - энциклопедия по комьюнити Shagaet.
